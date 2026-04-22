@@ -7,6 +7,10 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{827E0CD3-B72
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KerbalDialogueKit", "src\KerbalDialogueKit\KerbalDialogueKit.csproj", "{A1E36EE7-19AA-4FE5-85D2-24EE495689C2}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0AB3BF05-4346-4AA6-1389-037BE0695223}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KerbalDialogueKit.Tests", "tests\KerbalDialogueKit.Tests\KerbalDialogueKit.Tests.csproj", "{BED262F3-D250-49A7-9158-274C73101369}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -29,11 +33,24 @@ Global
 		{A1E36EE7-19AA-4FE5-85D2-24EE495689C2}.Release|x64.Build.0 = Release|Any CPU
 		{A1E36EE7-19AA-4FE5-85D2-24EE495689C2}.Release|x86.ActiveCfg = Release|Any CPU
 		{A1E36EE7-19AA-4FE5-85D2-24EE495689C2}.Release|x86.Build.0 = Release|Any CPU
+		{BED262F3-D250-49A7-9158-274C73101369}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BED262F3-D250-49A7-9158-274C73101369}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BED262F3-D250-49A7-9158-274C73101369}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{BED262F3-D250-49A7-9158-274C73101369}.Debug|x64.Build.0 = Debug|Any CPU
+		{BED262F3-D250-49A7-9158-274C73101369}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{BED262F3-D250-49A7-9158-274C73101369}.Debug|x86.Build.0 = Debug|Any CPU
+		{BED262F3-D250-49A7-9158-274C73101369}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BED262F3-D250-49A7-9158-274C73101369}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BED262F3-D250-49A7-9158-274C73101369}.Release|x64.ActiveCfg = Release|Any CPU
+		{BED262F3-D250-49A7-9158-274C73101369}.Release|x64.Build.0 = Release|Any CPU
+		{BED262F3-D250-49A7-9158-274C73101369}.Release|x86.ActiveCfg = Release|Any CPU
+		{BED262F3-D250-49A7-9158-274C73101369}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{A1E36EE7-19AA-4FE5-85D2-24EE495689C2} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{BED262F3-D250-49A7-9158-274C73101369} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
 	EndGlobalSection
 EndGlobal
