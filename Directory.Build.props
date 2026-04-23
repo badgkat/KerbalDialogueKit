@@ -1,0 +1,13 @@
+<Project>
+  <PropertyGroup>
+    <!-- Redirect all intermediate outputs (obj/) outside GameData so KSP
+         doesn't try to load stale/debug copies of our assemblies. Per-project
+         subdirs avoid collisions between the main, test, and demo projects. -->
+    <BaseIntermediateOutputPath>C:\Users\bklen\ksp-dev\KDK-build\obj\$(MSBuildProjectName)\</BaseIntermediateOutputPath>
+
+    <!-- Default BaseOutputPath (bin/) also goes outside GameData. Projects
+         that ship (main library, demo) override OutputPath to go to Plugins/
+         explicitly. Projects that don't ship (tests) inherit this default. -->
+    <BaseOutputPath>C:\Users\bklen\ksp-dev\KDK-build\bin\$(MSBuildProjectName)\</BaseOutputPath>
+  </PropertyGroup>
+</Project>
