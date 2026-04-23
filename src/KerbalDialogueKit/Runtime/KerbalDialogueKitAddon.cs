@@ -43,6 +43,7 @@ namespace KerbalDialogueKit.Runtime
             DialogueKit.Initialize(renderer, flags);
 
             GameEvents.onGameStateLoad.Add(OnGameStateLoaded);
+            LoadConfigScenes();
             Debug.Log("[KerbalDialogueKit] Initialized v0.1.0");
         }
 
@@ -126,6 +127,26 @@ namespace KerbalDialogueKit.Runtime
             {
                 return false;
             }
+        }
+
+        private void LoadConfigScenes()
+        {
+            int count = 0;
+            foreach (var urlConfig in GameDatabase.Instance.GetConfigs("DIALOGUE_SCENE"))
+            {
+                try
+                {
+                    var adapter = new KerbalDialogueKit.Config.ConfigNodeAdapter(urlConfig.config);
+                    var scene = KerbalDialogueKit.Config.DialogueSceneLoader.Load(adapter);
+                    KerbalDialogueKit.Core.DialogueKit.Register(scene);
+                    count++;
+                }
+                catch (Exception ex)
+                {
+                    Debug.LogError($"[KerbalDialogueKit] Failed to load DIALOGUE_SCENE '{urlConfig.url}': {ex}");
+                }
+            }
+            Debug.Log($"[KerbalDialogueKit] Loaded {count} scene(s) from cfg.");
         }
     }
 }

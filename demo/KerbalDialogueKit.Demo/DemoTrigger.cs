@@ -8,9 +8,21 @@ namespace KerbalDialogueKit.Demo
     {
         public void OnGUI()
         {
-            if (GUI.Button(new Rect(20, 20, 180, 28), "KDK Demo Scene"))
+            if (GUI.Button(new Rect(20, 20, 200, 28), "KDK Demo Scene (code)"))
             {
                 RunDemo();
+            }
+            if (GUI.Button(new Rect(20, 56, 200, 28), "KDK Demo Scene (cfg)"))
+            {
+                if (!DialogueKit.EnqueueById("kdk_example_duna",
+                    new SceneCallbacks
+                    {
+                        OnChoiceMade = (id, v) => Debug.Log($"[KDK.Demo.cfg] {id}={v}"),
+                        OnSceneEnd = s => Debug.Log("[KDK.Demo.cfg] Scene ended")
+                    }))
+                {
+                    Debug.LogWarning("[KDK.Demo] Scene id not registered.");
+                }
             }
         }
 
