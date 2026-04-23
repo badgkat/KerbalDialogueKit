@@ -1,7 +1,7 @@
 {
   "NAME": "KerbalDialogueKit",
-  "URL": "",
-  "DOWNLOAD": "",
+  "URL": "https://raw.githubusercontent.com/badgkat/KerbalDialogueKit/main/KerbalDialogueKit.version",
+  "DOWNLOAD": "https://github.com/badgkat/KerbalDialogueKit/releases",
   "VERSION": {
     "MAJOR": 0,
     "MINOR": 1,

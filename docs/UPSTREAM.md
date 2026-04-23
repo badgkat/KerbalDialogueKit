@@ -7,9 +7,9 @@
 
 ### PR: Expose scene rendering API
 
+- **PR:** https://github.com/DymndLab/ChatterBox/pull/1
 - **Branch:** `public-api` on https://github.com/badgkat/ChatterBox
-- **Open PR at:** https://github.com/badgkat/ChatterBox/pull/new/public-api
-- **Status:** pending (ready for DymndLab to review)
+- **Status:** open (awaiting DymndLab review)
 - **Scope:** Changes 10 types (4 classes + 6 enums) from `internal` to `public`.
   Non-breaking — no behavioural changes. Enables external mods to build
   `ScenePopupDefinition` instances and call `ScenePopupController.Enqueue`.

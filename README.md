@@ -9,6 +9,12 @@ character-driven interactive dialogue.
 
 Early release. v0.1.0.
 
+Currently requires a locally-built ChatterBox from the
+[`public-api` branch](https://github.com/badgkat/ChatterBox/tree/public-api).
+Upstream PR at [DymndLab/ChatterBox#1](https://github.com/DymndLab/ChatterBox/pull/1).
+Once merged and a new ChatterBox version ships, stock CKAN-installed
+ChatterBox will work. See [`docs/UPSTREAM.md`](docs/UPSTREAM.md).
+
 ## Features
 
 - Trigger dialogue scenes from code, not just from ContractConfigurator state
