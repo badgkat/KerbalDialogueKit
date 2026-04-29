@@ -6,7 +6,10 @@
     <RootNamespace>KerbalDialogueKit.Demo</RootNamespace>
     <LangVersion>7.3</LangVersion>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
-    <OutputPath>$(MSBuildThisFileDirectory)..\..\Plugins\</OutputPath>
+    <!-- Deliberately not Plugins/. KSP auto-loads anything there, which would
+         re-deploy the demo's upper-left buttons into every install. To enable
+         the demo, copy the built DLL from demo/bin/ to KerbalDialogueKit/Plugins/. -->
+    <OutputPath>$(MSBuildThisFileDirectory)..\bin\</OutputPath>
     <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
   </PropertyGroup>
 
