@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using KerbalDialogueKit.Flags;
 using KerbalDialogueKit.Rendering;
@@ -14,6 +15,15 @@ namespace KerbalDialogueKit.Core
         private static FlagStore flagsRef;
         private static readonly Dictionary<string, DialogueScene> registry =
             new Dictionary<string, DialogueScene>();
+
+        public static event Action<string, string, string> OnAnyChoiceMade;
+        public static event Action<string> OnAnySceneEnded;
+
+        internal static void RaiseChoiceMade(string sceneId, string choiceId, string value) =>
+            OnAnyChoiceMade?.Invoke(sceneId, choiceId, value);
+
+        internal static void RaiseSceneEnded(string sceneId) =>
+            OnAnySceneEnded?.Invoke(sceneId);
 
         /// <summary>
         /// Called once by KerbalDialogueKitAddon at startup. Not for public use.

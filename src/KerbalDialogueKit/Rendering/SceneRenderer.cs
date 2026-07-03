@@ -117,6 +117,7 @@ namespace KerbalDialogueKit.Rendering
                 }
                 if (seg is DialogueChoice choice)
                 {
+                    var sceneId = currentScene.Id;
                     var overlay = overlayFactory();
                     overlay.Show(choice, selected =>
                     {
@@ -124,6 +125,7 @@ namespace KerbalDialogueKit.Rendering
                         {
                             flags.Set(choice.Id, selected.Value);
                             currentScene.Callbacks.OnChoiceMade?.Invoke(choice.Id, selected.Value);
+                            DialogueKit.RaiseChoiceMade(sceneId, choice.Id, selected.Value);
                         }
                         segmentIndex++;
                         PlayNextSegment();
@@ -153,6 +155,7 @@ namespace KerbalDialogueKit.Rendering
             segments = null;
             segmentIndex = 0;
             scene?.Callbacks.OnSceneEnd?.Invoke(scene);
+            if (scene != null) DialogueKit.RaiseSceneEnded(scene.Id);
         }
 
         public void CancelCurrent()
